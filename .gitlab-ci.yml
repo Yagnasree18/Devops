@@ -1,0 +1,10 @@
+stages:
+  - test
+
+test_job:
+  stage: test
+  image: python:3.10
+  before_script:
+    - pip install django djangorestframework
+  script:
+    - python manage.py test
